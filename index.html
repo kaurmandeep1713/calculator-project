@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      div {
+        background-color: blueviolet;
+        width: 300px;
+        padding: 50px;
+        border: 2px solid black;
+        border-radius: 50px;
+        box-shadow: 10px 10px 3px;
+        text-align: center;
+      }
+      button {
+        background-color: brown;
+        color: white;
+        height: 50px;
+        width: 50px;
+        font-size: 30px;
+        margin: 10px;
+      }
+
+      input {
+        font-size: 25px;
+        width: 90%;
+        text-align: right;
+      }
+    </style>
+
+    <script>
+      function btnclick(n) {
+        document.getElementById("i1").value += n;
+      }
+
+      function clr() {
+        document.getElementById("i1").value = "";
+      }
+
+      function eql() {
+        x = document.getElementById("i1").value;
+        res = eval(x);
+        document.getElementById("i1").value = res;
+      }
+
+      function square() {
+        n = document.getElementById("i1").value;
+        res = n * n;
+        document.getElementById("i1").value = res;
+      }
+
+      function cube() {
+        a = document.getElementById("i1").value;
+        res = a * a * a;
+        document.getElementById("i1").value = res;
+      }
+
+      function fact() {
+        let num = Number(document.getElementById("i1").value);
+        let fact = 1;
+
+        for (var i = 1; i <= num; i++) {
+          fact = fact * i;
+        }
+        document.getElementById("i1").value = fact;
+      }
+    </script>
+  </head>
+  <body>
+    <div>
+      <input type="text" name="" id="i1" /><br />
+
+      <button onclick="btnclick('7')">7</button>
+      <button onclick="btnclick('8')">8</button>
+      <button onclick="btnclick('9')">9</button>
+      <button onclick="btnclick('+')">+</button>
+
+      <button onclick="btnclick('4')">4</button>
+      <button onclick="btnclick('5')">5</button>
+      <button onclick="btnclick('6')">6</button>
+      <button onclick="btnclick('-')">-</button>
+
+      <button onclick="btnclick('1')">1</button>
+      <button onclick="btnclick('2')">2</button>
+      <button onclick="btnclick('3')">3</button>
+      <button onclick="btnclick('*')">*</button>
+
+      <button onclick="clr()">c</button>
+      <button onclick="eql()">=</button>
+      <button onclick="btnclick('0')">0</button>
+      <button onclick="btnclick('/')">/</button>
+
+      <br />
+      <button onclick="square()">^2</button>
+      <button onclick="cube()">^3</button>
+      <button onclick="fact()">n!</button>
+    </div>
+  </body>
+</html>
